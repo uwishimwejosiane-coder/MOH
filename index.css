@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --brand-primary: 30 168 150;
+  --brand-secondary: 255 113 91;
+  --neutral-0: 76 84 84;
+  --neutral-1: 82 63 56;
+  --surface-0: 255 255 255;
+  --surface-1: 247 248 249;
+  --text-0: 16 24 24;
+  --text-1: 76 84 84;
+  --border-0: 220 224 224;
+  --glass-bg: 255 255 255;
+  --glass-border: 220 224 224;
+}
+
+body {
+  min-height: 100vh;
+  background-color: rgb(var(--surface-1));
+  color: rgb(var(--text-0));
+  font-family: "Manrope", "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.glass {
+  background-color: rgb(var(--glass-bg) / 0.12);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+}
+
+.glass-border {
+  border-color: rgb(var(--glass-border) / 0.18);
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .glass {
+    background-color: rgb(var(--glass-bg) / 0.22);
+  }
+}
